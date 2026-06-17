@@ -1,6 +1,39 @@
-.idea
-.gradle
-target
-*.iml
-**/*.pbf
+# OS
 .DS_Store
+
+# IDEs
+.idea
+*.iml
+.vscode/*
+
+# Build output
+target
+.gradle
+build
+*.jar
+
+# Java / Scala
+*.class
+
+# Python
+venv
+__pycache__
+*.pyc
+*.egg-info/
+.eggs
+
+# Node
+node_modules
+dist
+.next/
+.turbo/
+
+# Temp / logs
+*.log
+*cache*
+
+# Geo data (large binary files used by Valhalla etc.)
+**/*.pbf
+
+# Docker volume data
+**/tempo-data/
